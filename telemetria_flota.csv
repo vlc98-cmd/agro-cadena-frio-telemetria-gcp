@@ -1,0 +1,301 @@
+timestamp,vehiculo_id,ruta,producto,temp_c,amperaje_compresor,puerta_abierta
+2026-12-11 05:00:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.05,14.76,0
+2026-12-11 05:02:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.82,15.56,0
+2026-12-11 05:04:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.64,15.77,0
+2026-12-11 05:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.47,15.57,0
+2026-12-11 05:08:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.14,14.86,0
+2026-12-11 05:10:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.44,15.61,0
+2026-12-11 05:12:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.11,18.25,0
+2026-12-11 05:14:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.67,13.76,0
+2026-12-11 05:16:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.98,16.3,0
+2026-12-11 05:18:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.28,19.04,0
+2026-12-11 05:20:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.04,14.32,0
+2026-12-11 05:22:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.2,15.24,0
+2026-12-11 05:24:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.6,13.39,0
+2026-12-11 05:26:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.6,13.52,0
+2026-12-11 05:28:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.72,21.26,0
+2026-12-11 05:30:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.69,13.48,0
+2026-12-11 05:32:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.44,15.73,0
+2026-12-11 05:34:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.43,21.04,0
+2026-12-11 05:36:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.68,15.36,0
+2026-12-11 05:38:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.47,21.23,0
+2026-12-11 05:40:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.28,13.64,0
+2026-12-11 05:42:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.75,21.25,0
+2026-12-11 05:44:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.71,13.69,0
+2026-12-11 05:46:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.88,16.57,0
+2026-12-11 05:48:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.07,16.37,0
+2026-12-11 05:50:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.38,18.35,0
+2026-12-11 05:52:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,2.9,14.7,0
+2026-12-11 05:54:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.39,14.87,0
+2026-12-11 05:56:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.71,20.87,1
+2026-12-11 05:58:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.25,21.92,0
+2026-12-11 06:00:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.07,18.29,0
+2026-12-11 06:02:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.36,13.12,0
+2026-12-11 06:04:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.2,15.15,0
+2026-12-11 06:06:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.51,15.05,0
+2026-12-11 06:08:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.0,18.43,0
+2026-12-11 06:10:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.71,14.47,0
+2026-12-11 06:12:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.05,22.21,0
+2026-12-11 06:14:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.98,22.15,0
+2026-12-11 06:16:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.83,18.02,0
+2026-12-11 06:18:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.38,14.73,0
+2026-12-11 06:20:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.17,14.77,0
+2026-12-11 06:22:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.92,14.66,0
+2026-12-11 06:24:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.71,19.04,1
+2026-12-11 06:26:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.01,17.82,0
+2026-12-11 06:28:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.19,14.8,0
+2026-12-11 06:30:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.84,13.96,0
+2026-12-11 06:32:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.53,20.88,0
+2026-12-11 06:34:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.72,17.82,0
+2026-12-11 06:36:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.71,21.58,0
+2026-12-11 06:38:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.42,15.67,0
+2026-12-11 06:40:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.79,21.29,0
+2026-12-11 06:42:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.83,16.49,0
+2026-12-11 06:44:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.59,15.9,0
+2026-12-11 06:46:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.44,14.87,0
+2026-12-11 06:48:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.51,13.56,0
+2026-12-11 06:50:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.12,16.09,0
+2026-12-11 06:52:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.95,14.7,0
+2026-12-11 06:54:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.61,15.92,0
+2026-12-11 06:56:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.29,14.93,0
+2026-12-11 06:58:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.36,14.81,0
+2026-12-11 07:00:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.78,17.42,0
+2026-12-11 07:02:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.02,14.75,0
+2026-12-11 07:04:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,6.09,20.2,0
+2026-12-11 07:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.06,14.6,0
+2026-12-11 07:08:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.26,15.12,0
+2026-12-11 07:10:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.98,14.36,0
+2026-12-11 07:12:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.47,15.61,0
+2026-12-11 07:14:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.13,14.34,0
+2026-12-11 07:16:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.18,17.11,0
+2026-12-11 07:18:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,5.84,19.35,1
+2026-12-11 07:20:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.92,17.79,0
+2026-12-11 07:22:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.47,20.56,1
+2026-12-11 07:24:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.26,14.53,0
+2026-12-11 07:26:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.45,19.25,0
+2026-12-11 07:28:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.33,15.07,0
+2026-12-11 07:30:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.83,13.91,0
+2026-12-11 07:32:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.62,15.52,0
+2026-12-11 07:34:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.91,16.48,0
+2026-12-11 07:36:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.0,17.65,0
+2026-12-11 07:38:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,2.84,14.49,0
+2026-12-11 07:40:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.9,21.68,1
+2026-12-11 07:42:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.05,14.73,0
+2026-12-11 07:44:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.64,17.64,0
+2026-12-11 07:46:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.25,15.04,0
+2026-12-11 07:48:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.55,15.56,0
+2026-12-11 07:50:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.53,13.82,0
+2026-12-11 07:52:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.56,15.93,0
+2026-12-11 07:54:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.67,15.83,0
+2026-12-11 07:56:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.34,14.78,0
+2026-12-11 07:58:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.07,14.65,0
+2026-12-11 08:00:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.3,19.97,1
+2026-12-11 08:02:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.51,15.55,0
+2026-12-11 08:04:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.55,13.62,0
+2026-12-11 08:06:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,5.96,19.83,0
+2026-12-11 08:08:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.6,20.68,0
+2026-12-11 08:10:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.55,15.28,0
+2026-12-11 08:12:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.61,13.58,0
+2026-12-11 08:14:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.51,13.18,0
+2026-12-11 08:16:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.21,14.89,0
+2026-12-11 08:18:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.83,19.46,1
+2026-12-11 08:20:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.02,22.03,0
+2026-12-11 08:22:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,5.87,19.51,0
+2026-12-11 08:24:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.73,19.69,1
+2026-12-11 08:26:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.77,16.13,0
+2026-12-11 08:28:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.66,17.28,0
+2026-12-11 08:30:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.39,18.85,0
+2026-12-11 08:32:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.07,14.55,0
+2026-12-11 08:34:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.33,12.89,0
+2026-12-11 08:36:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.08,18.36,0
+2026-12-11 08:38:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.68,14.1,0
+2026-12-11 08:40:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.62,19.3,0
+2026-12-11 08:42:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.53,13.96,0
+2026-12-11 08:44:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.21,21.63,1
+2026-12-11 08:46:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.14,17.91,0
+2026-12-11 08:48:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.72,16.07,0
+2026-12-11 08:50:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.55,13.96,0
+2026-12-11 08:52:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.42,20.29,0
+2026-12-11 08:54:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.5,20.77,0
+2026-12-11 08:56:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.4,15.15,0
+2026-12-11 08:58:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.35,13.59,0
+2026-12-11 09:00:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.21,12.99,0
+2026-12-11 09:02:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.23,22.47,1
+2026-12-11 09:04:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.48,15.3,0
+2026-12-11 09:06:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.22,13.04,0
+2026-12-11 09:08:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.39,20.44,0
+2026-12-11 09:10:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.11,16.24,0
+2026-12-11 09:12:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,5.94,19.79,1
+2026-12-11 09:14:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.17,15.16,0
+2026-12-11 09:16:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.99,14.27,0
+2026-12-11 09:18:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.43,15.76,0
+2026-12-11 09:20:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.81,19.89,1
+2026-12-11 09:22:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,5.85,20.06,0
+2026-12-11 09:24:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.93,17.71,0
+2026-12-11 09:26:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.55,13.36,0
+2026-12-11 09:28:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.89,21.91,0
+2026-12-11 09:30:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.47,13.38,0
+2026-12-11 09:32:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.83,13.97,0
+2026-12-11 09:34:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.46,15.12,0
+2026-12-11 09:36:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.94,14.88,0
+2026-12-11 09:38:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.94,14.43,0
+2026-12-11 09:40:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.27,16.71,0
+2026-12-11 09:42:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.12,20.18,0
+2026-12-11 09:44:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.69,17.74,0
+2026-12-11 09:46:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.15,18.65,0
+2026-12-11 09:48:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.54,15.74,0
+2026-12-11 09:50:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.7,13.73,0
+2026-12-11 09:52:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.02,18.28,0
+2026-12-11 09:54:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.19,14.78,0
+2026-12-11 09:56:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.95,14.88,0
+2026-12-11 09:58:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.07,22.05,1
+2026-12-11 10:00:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,6.02,20.11,0
+2026-12-11 10:02:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.88,21.61,1
+2026-12-11 10:04:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.01,14.54,0
+2026-12-11 10:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.95,14.5,0
+2026-12-11 10:08:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.76,17.5,0
+2026-12-11 10:10:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.76,21.76,0
+2026-12-11 10:12:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.34,13.27,0
+2026-12-11 10:14:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.42,13.72,0
+2026-12-11 10:16:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.8,15.84,0
+2026-12-11 10:18:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.24,15.0,0
+2026-12-11 10:20:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.59,20.62,1
+2026-12-11 10:22:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.12,21.84,1
+2026-12-11 10:24:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,2.89,13.98,0
+2026-12-11 10:26:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.03,16.78,0
+2026-12-11 10:28:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.85,17.42,0
+2026-12-11 10:30:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.75,13.82,0
+2026-12-11 10:32:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.55,15.19,0
+2026-12-11 10:34:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.73,14.04,0
+2026-12-11 10:36:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.8,21.45,0
+2026-12-11 10:38:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.98,14.3,0
+2026-12-11 10:40:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.35,15.1,0
+2026-12-11 10:42:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.77,13.7,0
+2026-12-11 10:44:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.27,22.68,0
+2026-12-11 10:46:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.07,22.07,0
+2026-12-11 10:48:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.14,14.73,0
+2026-12-11 10:50:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.64,13.81,0
+2026-12-11 10:52:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.28,15.08,0
+2026-12-11 10:54:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.45,15.74,0
+2026-12-11 10:56:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.17,16.59,0
+2026-12-11 10:58:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.29,14.63,0
+2026-12-11 11:00:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.12,21.89,1
+2026-12-11 11:02:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.96,14.19,0
+2026-12-11 11:04:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.7,13.61,0
+2026-12-11 11:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.49,15.86,0
+2026-12-11 11:08:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.1,16.06,0
+2026-12-11 11:10:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,6.05,20.26,0
+2026-12-11 11:12:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.64,15.4,0
+2026-12-11 11:14:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.01,16.16,0
+2026-12-11 11:16:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.42,18.85,0
+2026-12-11 11:18:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.02,18.09,0
+2026-12-11 11:20:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.55,15.83,0
+2026-12-11 11:22:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.15,21.49,1
+2026-12-11 11:24:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.43,15.22,0
+2026-12-11 11:26:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.5,13.86,0
+2026-12-11 11:28:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.47,13.73,0
+2026-12-11 11:30:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.21,15.03,0
+2026-12-11 11:32:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.37,15.2,0
+2026-12-11 11:34:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.51,15.12,0
+2026-12-11 11:36:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.89,14.41,0
+2026-12-11 11:38:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.93,19.54,1
+2026-12-11 11:40:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.02,20.09,0
+2026-12-11 11:42:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.82,13.95,0
+2026-12-11 11:44:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.11,21.94,1
+2026-12-11 11:46:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.32,15.22,0
+2026-12-11 11:48:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.8,13.74,0
+2026-12-11 11:50:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.55,15.69,0
+2026-12-11 11:52:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.56,13.22,0
+2026-12-11 11:54:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.62,15.75,0
+2026-12-11 11:56:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.0,14.1,0
+2026-12-11 11:58:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.66,15.87,0
+2026-12-11 12:00:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.36,13.84,0
+2026-12-11 12:02:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.68,13.87,0
+2026-12-11 12:04:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.12,14.64,0
+2026-12-11 12:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.93,16.67,0
+2026-12-11 12:08:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.69,15.5,0
+2026-12-11 12:10:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.97,19.81,0
+2026-12-11 12:12:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.79,14.33,0
+2026-12-11 12:14:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.48,18.66,0
+2026-12-11 12:16:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.2,16.4,0
+2026-12-11 12:18:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.28,13.34,0
+2026-12-11 12:20:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.87,16.25,0
+2026-12-11 12:22:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.21,14.99,0
+2026-12-11 12:24:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.84,19.5,0
+2026-12-11 12:26:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.85,19.46,1
+2026-12-11 12:28:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.3,13.61,0
+2026-12-11 12:30:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.32,12.88,0
+2026-12-11 12:32:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.8,17.82,0
+2026-12-11 12:34:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.87,14.47,0
+2026-12-11 12:36:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.78,17.61,0
+2026-12-11 12:38:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.25,20.11,0
+2026-12-11 12:40:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.24,21.98,1
+2026-12-11 12:42:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.13,20.07,1
+2026-12-11 12:44:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.73,19.6,0
+2026-12-11 12:46:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.44,19.01,0
+2026-12-11 12:48:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.76,15.66,0
+2026-12-11 12:50:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.53,15.02,0
+2026-12-11 12:52:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.91,16.53,0
+2026-12-11 12:54:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.36,15.24,0
+2026-12-11 12:56:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.64,19.68,0
+2026-12-11 12:58:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.66,14.17,0
+2026-12-11 13:00:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.43,15.39,0
+2026-12-11 13:02:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.04,16.8,0
+2026-12-11 13:04:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,2.88,14.72,0
+2026-12-11 13:06:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.6,14.17,0
+2026-12-11 13:08:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.54,14.98,0
+2026-12-11 13:10:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.6,14.09,0
+2026-12-11 13:12:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.28,14.83,0
+2026-12-11 13:14:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.08,14.57,0
+2026-12-11 13:16:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.41,15.4,0
+2026-12-11 13:18:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.71,21.27,0
+2026-12-11 13:20:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.69,20.98,0
+2026-12-11 13:22:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.58,14.13,0
+2026-12-11 13:24:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.1,18.2,0
+2026-12-11 13:26:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.8,17.93,0
+2026-12-11 13:28:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.51,14.95,0
+2026-12-11 13:30:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.26,14.89,0
+2026-12-11 13:32:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.06,14.23,0
+2026-12-11 13:34:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.47,19.0,0
+2026-12-11 13:36:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,3.33,14.65,0
+2026-12-11 13:38:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.81,17.61,0
+2026-12-11 13:40:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.46,13.96,0
+2026-12-11 13:42:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.7,20.87,0
+2026-12-11 13:44:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.8,15.85,0
+2026-12-11 13:46:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.53,13.72,0
+2026-12-11 13:48:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.79,14.55,0
+2026-12-11 13:50:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.9,19.24,0
+2026-12-11 13:52:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.69,14.24,0
+2026-12-11 13:54:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.31,19.15,0
+2026-12-11 13:56:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.87,18.21,0
+2026-12-11 13:58:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.98,13.99,0
+2026-12-11 14:00:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.54,20.72,1
+2026-12-11 14:02:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.88,16.11,0
+2026-12-11 14:04:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,2.9,14.14,0
+2026-12-11 14:06:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.28,15.36,0
+2026-12-11 14:08:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,4.9,17.99,0
+2026-12-11 14:10:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.38,20.13,1
+2026-12-11 14:12:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.54,20.93,0
+2026-12-11 14:14:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.24,14.91,0
+2026-12-11 14:16:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.39,13.48,0
+2026-12-11 14:18:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.74,19.87,1
+2026-12-11 14:20:00,TRK-405,Donmatías - Planta Medellín,Derivados Lácteos,5.62,19.65,0
+2026-12-11 14:22:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.51,13.93,0
+2026-12-11 14:24:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.58,13.28,0
+2026-12-11 14:26:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.51,15.32,0
+2026-12-11 14:28:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.46,13.87,0
+2026-12-11 14:30:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.22,16.52,0
+2026-12-11 14:32:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,2.57,13.56,0
+2026-12-11 14:34:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.3,12.82,0
+2026-12-11 14:36:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,7.06,21.97,0
+2026-12-11 14:38:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.26,14.56,0
+2026-12-11 14:40:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,4.23,16.92,0
+2026-12-11 14:42:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.48,15.15,0
+2026-12-11 14:44:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,2.69,14.04,0
+2026-12-11 14:46:00,TRK-312,La Unión - Planta Oriente,Crema de Leche,3.35,15.02,0
+2026-12-11 14:48:00,TRK-104,Entrerríos - Planta Medellín,Quesito y Cuajada,3.92,15.78,0
+2026-12-11 14:50:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.5,21.16,0
+2026-12-11 14:52:00,TRK-208,Santa Rosa de Osos - Planta Medellín,Leche Cruda,6.84,21.73,0
+2026-12-11 14:54:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.41,15.18,0
+2026-12-11 14:56:00,TRK-519,Rionegro - Centro Distribución,Yogur y Kumis,3.67,15.92,0
+2026-12-11 14:58:00,TRK-101,San Pedro de los Milagros - Planta Medellín,Leche Cruda,2.28,13.31,0
